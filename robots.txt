@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skiingthewest.com/sitemap.xml
